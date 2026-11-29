@@ -21,6 +21,10 @@ Energy is a local number on `PlayerController`, so no patch and no network traff
 - The effect checks energy once per frame; a single frame at zero energy is possible before it triggers and the vanilla sprint check fails that frame.
 - Only the Arctic Coffee Cup exists today.
 
+## Held description
+
+`CoffeeCupCharm.Description` returns `Domain/SecondWindText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 
 - **References and level state:** nothing needed. The mod keeps no per-level state: `SecondWind` has no fields besides its charm, and nothing static holds a game object.

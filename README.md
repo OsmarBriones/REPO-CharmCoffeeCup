@@ -11,6 +11,8 @@ Second Wind: keep the Coffee Cup in your pocket and, the moment your energy runs
 3. A short pause follows, shown on the slot, before it can work again.
 4. Take the cup out of the pocket and the power stops.
 
+Not sure what it does? Hold the Coffee Cup and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Second Wind:** when your energy runs out, part of it comes right back so you can get away.

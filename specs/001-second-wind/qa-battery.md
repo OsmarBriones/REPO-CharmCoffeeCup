@@ -13,6 +13,11 @@ Set `DebugMode = true` in the `Debug` section of `BepInEx/config/com.osmar.Charm
 - [ ] Take the cup out: at zero energy nothing is restored.
 - [ ] Repeat about 5 times: the cup breaks, the slot empties, the power stops, no errors in the log.
 
+## Held description
+- [ ] Hold the Coffee Cup: its name and the description appear at the bottom, readable, not covering the inventory slots, with no flicker; they fade when you let go.
+- [ ] The sentence matches what the power does.
+- [ ] Change the settings it mentions on the host: the sentence follows.
+
 ## Settings
 - [ ] `CooldownSeconds = 0`: no veil, it triggers every time the bar hits zero.
 - [ ] `WearPercent = 0`: no wear. `RestorePercent = 100`: full bar.
