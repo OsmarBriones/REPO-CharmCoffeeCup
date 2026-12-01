@@ -3,9 +3,7 @@
 ## [Unreleased]
 
 ### Added
-- Holding the Coffee Cup shows what it does at the bottom of the screen, with the settings the host chose.
-- `Debug.DebugMode` (off by default): puts a Coffee Cup on the floor at the start of each level and writes detailed logs.
-- Second Wind: a Coffee Cup in a pocket restores part of your energy the moment it runs out, wearing the cup down. Cooldown shown on the slot.
-
-### Changed
-- Runtime hygiene pass: guarded the debug log in the per-frame effect; no per-level state, nothing else to change.
+- Second Wind: with the Coffee Cup in your pocket, part of your energy comes back the moment it runs out. Each use wears the cup down, and its inventory slot shows the short pause before it can work again.
+- Hold the Coffee Cup to read what it does.
+- The host's settings apply to everyone: how much energy returns, how much the cup wears and how long the pause is.
+- `DebugMode` and `SpawnNow` to place a Coffee Cup in front of you for testing.

@@ -32,4 +32,3 @@ Energy is a local number on `PlayerController`, so no patch and no network traff
 - **Debug logs:** fixed. The one `LogDebug` inside `Update` (energy restored) is now guarded with `if (Charm.DebugMode)`.
 - **Changes to the game:** nothing needed. The only write is a one-time energy refill when the energy hits zero; there is nothing to restore.
 - **Static game objects and Find calls:** none.
-- Known limit outside this mod: while the charm is active, CharmCore's `IsActive` and `CharmSetting.Value` build their host-setting key strings on each call; that is CharmCore's code and was left alone.
