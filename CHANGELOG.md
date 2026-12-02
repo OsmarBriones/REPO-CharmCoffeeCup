@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-12-01
 
 ### Added
 - Second Wind: with the Coffee Cup in your pocket, part of your energy comes back the moment it runs out. Each use wears the cup down, and its inventory slot shows the short pause before it can work again.
